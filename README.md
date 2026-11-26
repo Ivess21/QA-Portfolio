@@ -1,7 +1,7 @@
 # QA Portfolio | Ives Agustín Acosta
 
 QA Tester Jr. en formación | Estudiante de Ingeniería en Sistemas (UTN FRC)
-📍 Córdoba, Argentina · 🔗 [LinkedIn](https://www.linkedin.com/in/ives-acosta/?isSelfProfile=true) · ✉️ [ivesdev21@gmail.com]
+📍 Córdoba, Argentina · 🔗 [ivesdev21@gmail.com](mailto:ivesdev21@gmail.com)
 
 ## Sobre mí
 
@@ -21,8 +21,16 @@ Estudiante de Ingeniería en Sistemas de Información (UTN FRC) y QA Tester Jr. 
 
 
 ## Proyectos
+### 1. Automation Exercise — Automatización E2E (UI) y API Testing
 
-### 1. BuggyCars (aplicación web de práctica)
+Suite de pruebas automatizadas sobre la plataforma [Automation Exercise](https://automationexercise.com/), integrando validaciones de interfaz gráfica en múltiples navegadores y pruebas de contratos de API REST ejecutables por consola.
+
+* **Herramientas:** Cypress, Postman, Newman, JavaScript, Node.js.
+* **Cobertura UI (Cypress):** Verificación de carga inicial, carrusel, envío de formulario de contacto con carga de archivos (`fixtures`) y flujo completo del carrito de compras con validación dinámica de totales.
+* **Cobertura API (Postman / Newman):** 5 peticiones y 11 aserciones automatizadas validando listado de productos (`200`), búsqueda filtrada (`200`), manejo de parámetros faltantes (`400`), credenciales inválidas (`404`) y métodos HTTP no soportados (`405`).
+* **Repositorio y documentación completa:** [Ver proyecto Cypress-test-AE](https://github.com/Ivess21/Cypress-test-AE)
+
+### 2. BuggyCars (aplicación web de práctica)
 - **Tipo de testing:** [funcional, exploratorio, regresión…]
 - **Qué hice:** [X casos de prueba, Y bugs reportados, Z flujos cubiertos]
 - **Herramientas:** Jira, Flameshot.
@@ -31,7 +39,7 @@ Estudiante de Ingeniería en Sistemas de Información (UTN FRC) y QA Tester Jr. 
   - [Reportes de bugs](link)
   - [Tablero Jira](https://ivesdev21.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiYzUxNmRlNmY0NmJhNDEzZGJjOTFkODM3YTU4YTUxZTEiLCJwIjoiaiJ9)
   
-### 2. Secret Sauce
+### 3. Secret Sauce
 # Sauce Demo | Automatización E2E con Cypress
 
 ![Estado](https://img.shields.io/badge/estado-en%20pausa-yellow)
@@ -119,8 +127,6 @@ Son los que el propio sitio publica en su pantalla de login. No son datos reales
 2. Validar subtotal, impuestos y total en el resumen del checkout.
 3. [Refactorizar con comandos personalizados o Page Object Model.]
 4. [Integrar la ejecución en GitHub Actions.]
-
-## Qué aprendí
 
 
 ## Autor

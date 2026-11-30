@@ -14,7 +14,7 @@ Me estoy formando como QA, con interés en crecer hacia la automatización y la 
 
 | Proyecto | Qué probé | Herramientas |
 |---|---|---|
-| [Buggy Cars Rating: QA manual](https://github.com/Ivess21/buggycars-qa) | 5 casos de prueba de registro, 4 reportes de bugs en registro, perfil y listado, y una auditoría web | LibreOffice, Flameshot, Lighthouse |
+| [Buggy Cars Rating: QA manual](https://github.com/Ivess21/buggycars-qa) | 5 casos de prueba de registro, 4 reportes de bugs en registro, perfil y listado, y una auditoría web | LibreOffice, Jira, Flameshot, Lighthouse |
 | [Automation Exercise: UI y API](https://github.com/Ivess21/Cypress-test-AE) | Smoke test de interfaz con 4 tests y colección de API con 5 requests y 11 aserciones | Cypress, JavaScript, Postman, Newman |
 
 Ambos son proyectos de práctica sobre aplicaciones que no desarrollé. Cada repositorio incluye su documentación y evidencia.
